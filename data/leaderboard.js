@@ -1,6 +1,6 @@
 window.LB_DATA = {
  "schema": "local-llm-leaderboard@1",
- "generated": "2026-12-04T20:31Z",
+ "generated": "2026-12-04T20:58Z",
  "site": {
   "title": "Local LLM leaderboard",
   "subtitle": "RTX PRO 6000 + RTX 5090 workstation",
@@ -16635,6 +16635,56 @@ window.LB_DATA = {
        23.3
       ],
       "index": -21.0,
+      "complete": true
+     }
+    }
+   },
+   {
+    "id": "qwen4-35b-a3b-basalt-gap",
+    "model": "qwen4-35b-a3b-basalt",
+    "onBoard": true,
+    "name": "Qwen4-35B-A3B",
+    "variant": "NVFP4 · Basalt (DFlash 2)",
+    "vendor": "qwen",
+    "local": true,
+    "where": "RTX PRO 6000",
+    "running": false,
+    "results": {
+     "arc_agi2": {
+      "effort": "xhigh",
+      "otherEffort": 0,
+      "errors": 0,
+      "truncated": 0,
+      "medianSeconds": 99.1,
+      "medianTokens": 53985.0,
+      "budget": 65536,
+      "n": 7,
+      "solved": 0,
+      "score": 0.0,
+      "ci": [
+       0.0,
+       35.4
+      ],
+      "complete": false
+     },
+     "omniscience": {
+      "effort": "high",
+      "otherEffort": 0,
+      "errors": 0,
+      "truncated": 0,
+      "medianSeconds": 15.7,
+      "medianTokens": 5434.0,
+      "budget": 32768,
+      "n": 100,
+      "correct": 14,
+      "incorrect": 10,
+      "idk": 76,
+      "score": 14.0,
+      "ci": [
+       8.5,
+       22.1
+      ],
+      "index": 4.0,
       "complete": true
      }
     }
