@@ -1,6 +1,6 @@
 {
  "schema": "local-llm-leaderboard@1",
- "generated": "2026-12-04T21:53Z",
+ "generated": "2026-12-04T22:38Z",
  "site": {
   "title": "Local LLM leaderboard",
   "subtitle": "RTX PRO 6000 + RTX 5090 workstation",
@@ -14034,6 +14034,204 @@
       100.0,
       66.7,
       100.0
+     ]
+    },
+    "largest": "1m"
+   },
+   {
+    "id": "qwen4-35b-a3b-basalt-longctx",
+    "model": "qwen4-35b-a3b-basalt",
+    "name": "Qwen4-35B-A3B",
+    "variant": "NVFP4 · Basalt (DFlash 2)",
+    "vendor": "qwen",
+    "engine": "Basalt",
+    "setup": {
+     "en": "Basalt · RTX PRO 6000 · native 1M context · int8 KV",
+     "zh": "Basalt · RTX PRO 6000 · 原生 1M 上下文 · int8 KV"
+    },
+    "running": false,
+    "closedBook": {
+     "acc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "single": 0.0,
+     "chain": 0.0,
+     "list": 0.0,
+     "n": 20,
+     "solved": 0,
+     "complete": true,
+     "lost": null,
+     "gained": null,
+     "promptTokens": 184.0,
+     "coldTtft": 0.2,
+     "prefill": 1187.0,
+     "warmTtft": null,
+     "decode": 419.9,
+     "taskTime": 0.6,
+     "errors": 0,
+     "truncated": 0,
+     "formatMisses": 0
+    },
+    "bySize": {
+     "32k": {
+      "acc": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "single": 100.0,
+      "chain": 100.0,
+      "list": 100.0,
+      "n": 20,
+      "solved": 20,
+      "complete": true,
+      "lost": null,
+      "gained": null,
+      "promptTokens": 30388.0,
+      "coldTtft": 1.5,
+      "prefill": 20873.0,
+      "warmTtft": null,
+      "decode": 510.2,
+      "taskTime": 1.8,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 0
+     },
+     "128k": {
+      "acc": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "single": 100.0,
+      "chain": 100.0,
+      "list": 100.0,
+      "n": 20,
+      "solved": 20,
+      "complete": true,
+      "lost": 0,
+      "gained": 0,
+      "promptTokens": 122056.0,
+      "coldTtft": 5.9,
+      "prefill": 21235.0,
+      "warmTtft": null,
+      "decode": 525.5,
+      "taskTime": 6.2,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 0
+     },
+     "256k": {
+      "acc": 95.0,
+      "ci": [
+       85.0,
+       100.0
+      ],
+      "single": 92.9,
+      "chain": 100.0,
+      "list": 100.0,
+      "n": 20,
+      "solved": 19,
+      "complete": true,
+      "lost": 1,
+      "gained": 0,
+      "promptTokens": 248402.0,
+      "coldTtft": 13.0,
+      "prefill": 19656.0,
+      "warmTtft": null,
+      "decode": 399.8,
+      "taskTime": 13.6,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 0
+     },
+     "512k": {
+      "acc": 85.0,
+      "ci": [
+       65.0,
+       100.0
+      ],
+      "single": 92.9,
+      "chain": 50.0,
+      "list": 100.0,
+      "n": 20,
+      "solved": 17,
+      "complete": true,
+      "lost": 3,
+      "gained": 0,
+      "promptTokens": 493843.0,
+      "coldTtft": 29.6,
+      "prefill": 17000.0,
+      "warmTtft": null,
+      "decode": 377.1,
+      "taskTime": 30.0,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 3
+     },
+     "1m": {
+      "acc": 59.0,
+      "ci": [
+       37.0,
+       80.0
+      ],
+      "single": 71.4,
+      "chain": 0.0,
+      "list": 90.0,
+      "n": 20,
+      "solved": 11,
+      "complete": true,
+      "lost": 9,
+      "gained": 0,
+      "promptTokens": 986670.0,
+      "coldTtft": 77.4,
+      "prefill": 12871.0,
+      "warmTtft": null,
+      "decode": 298.0,
+      "taskTime": 77.9,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 8
+     }
+    },
+    "skipped": null,
+    "depth": {
+     "32k": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "128k": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "256k": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      66.7
+     ],
+     "512k": [
+      100.0,
+      100.0,
+      100.0,
+      66.7,
+      100.0
+     ],
+     "1m": [
+      66.7,
+      100.0,
+      50.0,
+      66.7,
+      66.7
      ]
     },
     "largest": "1m"
