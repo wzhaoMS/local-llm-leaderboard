@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <title>A pelican riding a bicycle</title>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd8f2" />
+      <stop offset="1" stop-color="#eaf9ff" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="800" height="500" fill="url(#sky)" />
+
+  
+  <g>
+    <circle cx="700" cy="75" r="32" fill="#ffd75e" />
+    <g stroke="#ffd75e" stroke-width="5" stroke-linecap="round">
+      <line x1="740" y1="75" x2="752" y2="75" />
+      <line x1="728.3" y1="103.3" x2="736.8" y2="111.8" />
+      <line x1="700" y1="115" x2="700" y2="127" />
+      <line x1="671.7" y1="103.3" x2="663.2" y2="111.8" />
+      <line x1="660" y1="75" x2="648" y2="75" />
+      <line x1="671.7" y1="46.7" x2="663.2" y2="38.2" />
+      <line x1="700" y1="35" x2="700" y2="23" />
+      <line x1="728.3" y1="46.7" x2="736.8" y2="38.2" />
+      <animateTransform attributeName="transform" type="rotate" from="0 700 75" to="360 700 75" dur="25s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  
+  <g fill="#ffffff" opacity="0.92">
+    <g>
+      <ellipse cx="0" cy="0" rx="46" ry="18" />
+      <ellipse cx="32" cy="-12" rx="30" ry="15" />
+      <ellipse cx="-30" cy="-8" rx="26" ry="13" />
+      <animateTransform attributeName="transform" type="translate" from="900 115" to="-220 115" dur="22s" repeatCount="indefinite" />
+    </g>
+    <g>
+      <ellipse cx="0" cy="0" rx="34" ry="14" />
+      <ellipse cx="24" cy="-9" rx="22" ry="11" />
+      <ellipse cx="-22" cy="-6" rx="18" ry="10" />
+      <animateTransform attributeName="transform" type="translate" from="950 55" to="-260 55" dur="34s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  
+  <rect y="445" width="800" height="55" fill="#7cb46b" />
+  <rect y="445" width="800" height="8" fill="#a8d08d" />
+  <g stroke="#5e9152" stroke-width="6" stroke-linecap="round">
+    <g>
+      <line x1="-120" y1="470" x2="920" y2="470" stroke-dasharray="45 55" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-100 0" dur="0.6s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  
+  <ellipse cx="400" cy="452" rx="215" ry="12" fill="#000000" opacity="0.13" />
+
+  
+  <g stroke="#ffffff" stroke-width="6" stroke-linecap="round">
+    <g>
+      <line x1="70" y1="300" x2="150" y2="300" />
+      <line x1="45" y1="335" x2="120" y2="335" />
+      <line x1="80" y1="372" x2="145" y2="372" />
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-45 0" dur="0.4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.8;0.15;0.8" dur="0.4s" repeatCount="indefinite" />
+    </g>
+  </g>
+
+  
+  <g>
+    <g fill="#d8862f">
+      <rect x="-12" y="0" width="24" height="5" fill="#555" />
+      <path d="M-13,-9 L16,-9 L11,0 L-9,0 Z" />
+      <animateMotion dur="1s" repeatCount="indefinite" path="M390,357 A28,28 0 0 1 418,385 A28,28 0 0 1 390,413 A28,28 0 0 1 362,385 A28,28 0 0 1 390,357" />
+    </g>
+  </g>
+
+  
+  <path fill="none" stroke="#d8862f" stroke-width="9" stroke-linecap="round" d="M325,305 Q381,325 390,357">
+    <animate attributeName="d" dur="1s" repeatCount="indefinite" values="       M325,305 Q381,325 390,357;       M325,305 Q395,338 418,385;       M325,305 Q380,350 390,413;       M325,305 Q367,338 362,385;       M325,305 Q381,325 390,357" />
+  </path>
+
+  
+  
+  <g transform="translate(250,380)">
+    <circle r="70" fill="none" stroke="#3a3a3a" stroke-width="9" />
+    <circle r="58" fill="none" stroke="#9aa0a6" stroke-width="3" />
+    <g stroke="#9aa0a6" stroke-width="3">
+      <line x1="0" y1="0" x2="58" y2="0" />
+      <line x1="0" y1="0" x2="29" y2="50.2" />
+      <line x1="0" y1="0" x2="-29" y2="50.2" />
+      <line x1="0" y1="0" x2="-58" y2="0" />
+      <line x1="0" y1="0" x2="-29" y2="-50.2" />
+      <line x1="0" y1="0" x2="29" y2="-50.2" />
+      <circle cx="58" cy="0" r="4" fill="#e05252" stroke="none" />
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.5s" repeatCount="indefinite" />
+    </g>
+    <circle r="7" fill="#3a3a3a" />
+  </g>
+
+  
+  <g transform="translate(550,380)">
+    <circle r="70" fill="none" stroke="#3a3a3a" stroke-width="9" />
+    <circle r="58" fill="none" stroke="#9aa0a6" stroke-width="3" />
+    <g stroke="#9aa0a6" stroke-width="3">
+      <line x1="0" y1="0" x2="58" y2="0" />
+      <line x1="0" y1="0" x2="29" y2="50.2" />
+      <line x1="0" y1="0" x2="-29" y2="50.2" />
+      <line x1="0" y1="0" x2="-58" y2="0" />
+      <line x1="0" y1="0" x2="-29" y2="-50.2" />
+      <line x1="0" y1="0" x2="29" y2="-50.2" />
+      <circle cx="58" cy="0" r="4" fill="#e05252" stroke="none" />
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.5s" repeatCount="indefinite" />
+    </g>
+    <circle r="7" fill="#3a3a3a" />
+  </g>
+
+  
+  <g stroke="#e05252" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M250,380 L390,385 L332,292" />
+    <path d="M332,292 L505,298" />
+    <path d="M390,385 L505,298" />
+    <path d="M505,298 L550,380" />
+    <path d="M250,380 L332,292" />
+    <path d="M505,298 L497,266" stroke-width="7" />
+    <path d="M480,262 Q498,252 516,264" stroke-width="7" />
+  </g>
+
+  
+  <line x1="332" y1="292" x2="332" y2="280" stroke="#3a3a3a" stroke-width="6" />
+  <path d="M304,280 Q332,266 360,280 Q332,290 304,280 Z" fill="#3a3a3a" />
+
+  
+  <g stroke="#555" stroke-width="3" stroke-dasharray="4 3" fill="none">
+    <line x1="250" y1="371" x2="390" y2="366" />
+    <line x1="250" y1="389" x2="390" y2="404" />
+  </g>
+  <circle cx="250" cy="380" r="9" fill="none" stroke="#555" stroke-width="3" />
+  <circle cx="390" cy="385" r="19" fill="none" stroke="#555" stroke-width="4" />
+
+  
+  <g>
+    <line x1="390" y1="385" x2="390" y2="413" stroke="#2f2f2f" stroke-width="7" stroke-linecap="round" />
+    <animateTransform attributeName="transform" type="rotate" from="0 390 385" to="360 390 385" dur="1s" repeatCount="indefinite" />
+  </g>
+
+  
+  <path fill="none" stroke="#f5a24b" stroke-width="9" stroke-linecap="round" d="M335,305 Q385,350 390,413">
+    <animate attributeName="d" dur="1s" repeatCount="indefinite" values="       M335,305 Q385,350 390,413;       M335,305 Q372,338 362,385;       M335,305 Q386,325 390,357;       M335,305 Q400,338 418,385;       M335,305 Q385,350 390,413" />
+  </path>
+
+  
+  <g>
+    <g fill="#f5a24b">
+      <rect x="-12" y="0" width="24" height="5" fill="#555" />
+      <path d="M-13,-9 L16,-9 L11,0 L-9,0 Z" />
+      <animateMotion dur="1s" repeatCount="indefinite" path="M390,413 A28,28 0 0 1 362,385 A28,28 0 0 1 390,357 A28,28 0 0 1 418,385 A28,28 0 0 1 390,413" />
+    </g>
+  </g>
+
+  
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="0.5s" repeatCount="indefinite" />
+
+    
+    <path d="M266,224 L222,202 L240,234 L220,240 L256,256 Z" fill="#fdf9ef" stroke="#cfc7b6" stroke-width="3" stroke-linejoin="round" />
+
+    
+    <ellipse cx="330" cy="245" rx="72" ry="52" fill="#fdf9ef" stroke="#cfc7b6" stroke-width="3" />
+
+    
+    <path d="M348,232 Q372,182 404,168" fill="none" stroke="#fdf9ef" stroke-width="24" stroke-linecap="round" />
+    <path d="M348,232 Q372,182 404,168" fill="none" stroke="#cfc7b6" stroke-width="28" stroke-linecap="round" opacity="0.25" />
+    <path d="M348,232 Q372,182 404,168" fill="none" stroke="#fdf9ef" stroke-width="22" stroke-linecap="round" />
+
+    
+    <circle cx="412" cy="163" r="25" fill="#fdf9ef" stroke="#cfc7b6" stroke-width="3" />
+
+    
+    <path fill="#f8b45c" opacity="0.95" d="M436,172 Q498,238 562,169">
+      <animate attributeName="d" dur="0.8s" repeatCount="indefinite" values="         M436,172 Q498,238 562,169;         M436,172 Q498,260 562,169;         M436,172 Q498,238 562,169" />
+    </path>
+
+    
+    <path d="M434,152 L568,167 L436,178 Z" fill="#f5a24b" stroke="#cf7f2a" stroke-width="2" stroke-linejoin="round" />
+
+    
+    <circle cx="419" cy="156" r="4.5" fill="#222" />
+    <circle cx="420.5" cy="154.5" r="1.5" fill="#fff" />
+
+    
+    <path d="M368,196 Q388,180 406,190" fill="none" stroke="#e05252" stroke-width="11" stroke-linecap="round" />
+    <path fill="none" stroke="#e05252" stroke-width="8" stroke-linecap="round" d="M370,198 Q340,215 322,242">
+      <animate attributeName="d" dur="0.6s" repeatCount="indefinite" values="         M370,198 Q340,215 322,242;         M370,198 Q334,206 316,230;         M370,198 Q340,215 322,242" />
+    </path>
+
+    
+    <g>
+      <path d="M296,224 Q400,204 486,256 Q400,268 298,250 Z" fill="#efe7d6" stroke="#cfc7b6" stroke-width="3" stroke-linejoin="round" />
+      <animateTransform attributeName="transform" type="rotate" values="0 310 234;-8 310 234;0 310 234" dur="0.6s" repeatCount="indefinite" />
+    </g>
+  </g>
+</svg>
