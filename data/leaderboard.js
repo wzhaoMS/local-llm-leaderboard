@@ -1,6 +1,6 @@
 window.LB_DATA = {
  "schema": "local-llm-leaderboard@1",
- "generated": "2026-12-04T20:58Z",
+ "generated": "2026-12-04T21:53Z",
  "site": {
   "title": "Local LLM leaderboard",
   "subtitle": "RTX PRO 6000 + RTX 5090 workstation",
@@ -16655,17 +16655,17 @@ window.LB_DATA = {
       "otherEffort": 0,
       "errors": 0,
       "truncated": 0,
-      "medianSeconds": 99.1,
-      "medianTokens": 53985.0,
+      "medianSeconds": 98.3,
+      "medianTokens": 51787.0,
       "budget": 65536,
-      "n": 7,
-      "solved": 0,
-      "score": 0.0,
+      "n": 40,
+      "solved": 3,
+      "score": 8.3,
       "ci": [
-       0.0,
-       35.4
+       3.0,
+       20.9
       ],
-      "complete": false
+      "complete": true
      },
      "omniscience": {
       "effort": "high",
