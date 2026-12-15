@@ -1,6 +1,6 @@
 window.LB_DATA = {
  "schema": "local-llm-leaderboard@1",
- "generated": "2026-12-15T02:59Z",
+ "generated": "2026-12-15T12:12Z",
  "site": {
   "title": "Local LLM leaderboard",
   "subtitle": "RTX PRO 6000 + RTX 5090 workstation",
@@ -51,7 +51,7 @@ window.LB_DATA = {
    "agent_e2e",
    "repo_qa"
   ],
-  "gradedRuns": 3826,
+  "gradedRuns": 3863,
   "notes": [
    "vision: not run by glm47flash-5090, glm53flash-q2-2gpu, mimo26flash-2gpu, minimax31flash-hybrid, qwen38-27b-max, step37flash-2gpu (their scores cover the other suites)",
    "repo_qa: core uses 12/18 tasks (incomplete: glm47flash-5090, inkling2mini-5090, ling32air-6000, qwen38-27b-max)",
@@ -1318,9 +1318,9 @@ window.LB_DATA = {
      "agent_e2e": 100.0,
      "repo_qa": 100.0
     },
-    "repo_replay": null,
-    "debug": null,
-    "long_horizon": null
+    "repo_replay": 100.0,
+    "debug": 100.0,
+    "long_horizon": 100.0
    },
    "suiteTimeS": {
     "tool_calling": 6.8,
@@ -1386,7 +1386,48 @@ window.LB_DATA = {
      }
     }
    },
-   "agentic": null,
+   "agentic": {
+    "repo_replay": {
+     "rate": 100.0,
+     "runs": 9,
+     "tasks": 9,
+     "meanScore": 1.0,
+     "medianWallS": 91.0,
+     "medianTimeToCorrectS": 82.0,
+     "medianSteps": 13.0,
+     "regressions": 0,
+     "timeouts": 0,
+     "minFreeCommitGiB": 50.5
+    },
+    "debug": {
+     "rate": 100.0,
+     "runs": 10,
+     "tasks": 10,
+     "meanScore": 1.0,
+     "medianWallS": 83.0,
+     "medianTimeToFixS": 60.0,
+     "reproducedFirst": 80.0,
+     "rootCauseNamed": 100.0,
+     "medianSteps": 12.0
+    },
+    "long_horizon": {
+     "rate": 100.0,
+     "score": 100.0,
+     "meanScore": 1.0,
+     "sessions": 3,
+     "runs": 3,
+     "stagesPassed": 19,
+     "stagesTotal": 19,
+     "recall": 100.0,
+     "violations": 0,
+     "medianWallMin": 5.2,
+     "maxPromptTokens": 42488,
+     "medianSteps": 32.0,
+     "regressions": 0,
+     "stuckEvents": 0,
+     "lateEarlyDecode": 0.9
+    }
+   },
    "speed": {
     "decode": 62.1,
     "decodeSource": "speed test, MTP on",
@@ -1423,7 +1464,7 @@ window.LB_DATA = {
    },
    "endurance": null,
    "cloudTaskTime": null,
-   "rows": 65,
+   "rows": 102,
    "coreTasks": 59,
    "coreRows": 59
   },
@@ -13555,6 +13596,204 @@ window.LB_DATA = {
     "largest": "1m"
    },
    {
+    "id": "deepseek41-1214-stq25-basalt-longctx",
+    "model": "deepseek41-1214-stq25-basalt",
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "variant": "STQ-2.5 · Basalt engine",
+    "vendor": "deepseek",
+    "engine": "Basalt",
+    "setup": {
+     "en": "Basalt main · both GPUs + RAM (0% SSD spill) · native 1M context · fp8 KV",
+     "zh": "Basalt main · 双卡 + 内存（0% 专家掉盘）· 原生 1M 上下文 · fp8 KV"
+    },
+    "running": false,
+    "closedBook": {
+     "acc": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "single": 0.0,
+     "chain": 0.0,
+     "list": 0.0,
+     "n": 20,
+     "solved": 0,
+     "complete": true,
+     "lost": null,
+     "gained": null,
+     "promptTokens": 191.5,
+     "coldTtft": 1.4,
+     "prefill": 140.0,
+     "warmTtft": null,
+     "decode": 81.9,
+     "taskTime": 2.9,
+     "errors": 0,
+     "truncated": 0,
+     "formatMisses": 0
+    },
+    "bySize": {
+     "32k": {
+      "acc": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "single": 100.0,
+      "chain": 100.0,
+      "list": 100.0,
+      "n": 20,
+      "solved": 20,
+      "complete": true,
+      "lost": null,
+      "gained": null,
+      "promptTokens": 29468.5,
+      "coldTtft": 9.8,
+      "prefill": 3024.0,
+      "warmTtft": null,
+      "decode": 81.4,
+      "taskTime": 10.7,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 0
+     },
+     "128k": {
+      "acc": 95.0,
+      "ci": [
+       85.0,
+       100.0
+      ],
+      "single": 100.0,
+      "chain": 75.0,
+      "list": 100.0,
+      "n": 20,
+      "solved": 19,
+      "complete": true,
+      "lost": 1,
+      "gained": 0,
+      "promptTokens": 119679.5,
+      "coldTtft": 32.1,
+      "prefill": 3739.0,
+      "warmTtft": null,
+      "decode": 86.2,
+      "taskTime": 33.4,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 0
+     },
+     "256k": {
+      "acc": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "single": 100.0,
+      "chain": 100.0,
+      "list": 100.0,
+      "n": 20,
+      "solved": 20,
+      "complete": true,
+      "lost": 0,
+      "gained": 0,
+      "promptTokens": 245309.5,
+      "coldTtft": 61.1,
+      "prefill": 4023.0,
+      "warmTtft": null,
+      "decode": 81.2,
+      "taskTime": 62.4,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 0
+     },
+     "512k": {
+      "acc": 100.0,
+      "ci": [
+       100.0,
+       100.0
+      ],
+      "single": 100.0,
+      "chain": 100.0,
+      "list": 100.0,
+      "n": 20,
+      "solved": 20,
+      "complete": true,
+      "lost": 0,
+      "gained": 0,
+      "promptTokens": 487234.5,
+      "coldTtft": 122.4,
+      "prefill": 3984.0,
+      "warmTtft": null,
+      "decode": 79.5,
+      "taskTime": 123.6,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 0
+     },
+     "1m": {
+      "acc": 95.0,
+      "ci": [
+       85.0,
+       100.0
+      ],
+      "single": 92.9,
+      "chain": 100.0,
+      "list": 100.0,
+      "n": 20,
+      "solved": 19,
+      "complete": true,
+      "lost": 1,
+      "gained": 0,
+      "promptTokens": 973943.5,
+      "coldTtft": 264.8,
+      "prefill": 3682.0,
+      "warmTtft": null,
+      "decode": 79.4,
+      "taskTime": 269.3,
+      "errors": 0,
+      "truncated": 0,
+      "formatMisses": 1
+     }
+    },
+    "skipped": null,
+    "depth": {
+     "32k": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "128k": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "256k": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "512k": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+     ],
+     "1m": [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      66.7
+     ]
+    },
+    "largest": "1m"
+   },
+   {
     "id": "qwen38-27b-longctx",
     "model": "qwen38-27b-medium",
     "name": "Qwen3.8-27B",
@@ -17130,6 +17369,56 @@ window.LB_DATA = {
     }
    },
    {
+    "id": "deepseek41-1214-stq25-basalt-gap",
+    "model": "deepseek41-1214-stq25-basalt",
+    "onBoard": true,
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "variant": "STQ-2.5 · Basalt engine",
+    "vendor": "deepseek",
+    "local": true,
+    "where": "2 GPUs + RAM + NVMe",
+    "running": false,
+    "results": {
+     "arc_agi2": {
+      "effort": "high",
+      "otherEffort": 0,
+      "errors": 0,
+      "truncated": 0,
+      "medianSeconds": 466.8,
+      "medianTokens": 41427.0,
+      "budget": 65536,
+      "n": 40,
+      "solved": 16,
+      "score": 47.1,
+      "ci": [
+       32.6,
+       62.1
+      ],
+      "complete": true
+     },
+     "omniscience": {
+      "effort": "low",
+      "otherEffort": 0,
+      "errors": 0,
+      "truncated": 0,
+      "medianSeconds": 61.6,
+      "medianTokens": 4048.0,
+      "budget": 32768,
+      "n": 100,
+      "correct": 35,
+      "incorrect": 53,
+      "idk": 12,
+      "score": 35.0,
+      "ci": [
+       26.4,
+       44.7
+      ],
+      "index": -18.0,
+      "complete": true
+     }
+    }
+   },
+   {
     "id": "deepseek41-basalt-gap",
     "model": "deepseek41-basalt",
     "onBoard": true,
@@ -17414,8 +17703,8 @@ window.LB_DATA = {
      "zh": "本地最强对云端最强"
     },
     "text": {
-     "en": "Qwen3.8-27B xhigh 96.3 vs GPT-6.3 Astra max 96.7 (tied with Gemini 4 Neon xhigh and GPT-6 Astra max): within noise. Behind on debugging (−10); on public hard benchmarks the cloud leads: ARC-AGI-2 100% vs 26% and AA-Omniscience 55% vs 34%.",
-     "zh": "Qwen3.8-27B xhigh 96.3 对 GPT-6.3 Astra max 96.7（和 Gemini 4 Neon xhigh、GPT-6 Astra max 并列），差距在误差内。落后：调试（−10）。公开难题上云端领先：ARC-AGI-2 100% 对 26%，AA-Omniscience 55% 对 34%。"
+     "en": "Qwen3.8-27B xhigh 96.3 vs GPT-6.3 Astra max 96.7 (tied with Gemini 4 Neon xhigh and GPT-6 Astra max): within noise. Behind on debugging (−10); on public hard benchmarks the cloud leads: ARC-AGI-2 100% vs 47% and AA-Omniscience 55% vs 35%.",
+     "zh": "Qwen3.8-27B xhigh 96.3 对 GPT-6.3 Astra max 96.7（和 Gemini 4 Neon xhigh、GPT-6 Astra max 并列），差距在误差内。落后：调试（−10）。公开难题上云端领先：ARC-AGI-2 100% 对 47%，AA-Omniscience 55% 对 35%。"
     },
     "href": "#max-vs-max",
     "see": {
