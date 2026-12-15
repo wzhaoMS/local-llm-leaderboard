@@ -1,6 +1,6 @@
 {
  "schema": "local-llm-leaderboard@1",
- "generated": "2026-12-04T22:38Z",
+ "generated": "2026-12-15T02:59Z",
  "site": {
   "title": "Local LLM leaderboard",
   "subtitle": "RTX PRO 6000 + RTX 5090 workstation",
@@ -51,7 +51,7 @@
    "agent_e2e",
    "repo_qa"
   ],
-  "gradedRuns": 3680,
+  "gradedRuns": 3826,
   "notes": [
    "vision: not run by glm47flash-5090, glm53flash-q2-2gpu, mimo26flash-2gpu, minimax31flash-hybrid, qwen38-27b-max, step37flash-2gpu (their scores cover the other suites)",
    "repo_qa: core uses 12/18 tasks (incomplete: glm47flash-5090, inkling2mini-5090, ling32air-6000, qwen38-27b-max)",
@@ -1050,6 +1050,162 @@
    "coreRows": 59
   },
   {
+   "id": "cloud-gpt-63-astra-max",
+   "name": "GPT-6.3 Astra",
+   "short": "GPT-6.3 Astra",
+   "variant": "cloud · effort max",
+   "vendor": "openai",
+   "params": "undisclosed",
+   "quant": "—",
+   "placement": "cloud",
+   "where": "Cloud (GitHub Copilot)",
+   "recommended": false,
+   "reference": true,
+   "partial": false,
+   "effort": "max",
+   "engineOf": null,
+   "maxEffort": true,
+   "speedOnly": false,
+   "status": "done",
+   "notes": "Closed cloud model run through the GitHub Copilot CLI on the same tasks and graders, as a reference. Not comparable on speed.",
+   "vramGiB": null,
+   "ramGiB": null,
+   "scores": {
+    "textCore": 96.7,
+    "textCoreCI": [
+     92.5,
+     100.0
+    ],
+    "allSuites": 97.0,
+    "suites": {
+     "tool_calling": 83.3,
+     "zh_intent": 90.0,
+     "finance_extract": 100.0,
+     "ts_coding": 100.0,
+     "reasoning": 100.0,
+     "vision": 100.0,
+     "browser_agent": 100.0,
+     "agent_e2e": 100.0,
+     "repo_qa": 100.0
+    },
+    "repo_replay": 100.0,
+    "debug": 100.0,
+    "long_horizon": 100.0
+   },
+   "suiteTimeS": {
+    "tool_calling": 7.8,
+    "zh_intent": 11.2,
+    "finance_extract": 10.1,
+    "ts_coding": 45.6,
+    "reasoning": 8.8,
+    "vision": 5.3,
+    "browser_agent": 17.5,
+    "agent_e2e": 36.1,
+    "repo_qa": 6.3
+   },
+   "agentFixS": 30.3,
+   "fullSuites": {
+    "score": 97.0,
+    "tasks": 59,
+    "rows": 59,
+    "suites": {
+     "tool_calling": {
+      "score": 83.3,
+      "tasks": 6,
+      "rows": 6
+     },
+     "zh_intent": {
+      "score": 90.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "finance_extract": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "ts_coding": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "reasoning": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "vision": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "browser_agent": {
+      "score": 100.0,
+      "tasks": 5,
+      "rows": 5
+     },
+     "agent_e2e": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "repo_qa": {
+      "score": 100.0,
+      "tasks": 12,
+      "rows": 12
+     }
+    }
+   },
+   "agentic": {
+    "repo_replay": {
+     "rate": 100.0,
+     "runs": 9,
+     "tasks": 9,
+     "meanScore": 1.0,
+     "medianWallS": 57.0,
+     "medianTimeToCorrectS": 55.0,
+     "medianSteps": 6.0,
+     "regressions": 0,
+     "timeouts": 0,
+     "minFreeCommitGiB": 0.3
+    },
+    "debug": {
+     "rate": 100.0,
+     "runs": 10,
+     "tasks": 10,
+     "meanScore": 1.0,
+     "medianWallS": 128.0,
+     "medianTimeToFixS": 55.0,
+     "reproducedFirst": 70.0,
+     "rootCauseNamed": 100.0,
+     "medianSteps": 16.0
+    },
+    "long_horizon": {
+     "rate": 100.0,
+     "score": 100.0,
+     "meanScore": 1.0,
+     "sessions": 3,
+     "runs": 3,
+     "stagesPassed": 19,
+     "stagesTotal": 19,
+     "recall": 100.0,
+     "violations": 0,
+     "medianWallMin": 4.0,
+     "maxPromptTokens": null,
+     "medianSteps": 26.0,
+     "regressions": 0,
+     "stuckEvents": 0,
+     "lateEarlyDecode": null
+    }
+   },
+   "speed": null,
+   "endurance": null,
+   "cloudTaskTime": 9.9,
+   "rows": 81,
+   "coreTasks": 59,
+   "coreRows": 59
+  },
+  {
    "id": "deepseek-v41-flash-offload",
    "name": "DeepSeek-V4.1-Flash",
    "short": "DeepSeek-V4.1-Flash",
@@ -1119,6 +1275,157 @@
    "rows": 0,
    "coreTasks": null,
    "coreRows": null
+  },
+  {
+   "id": "deepseek41-1214-stq25-basalt",
+   "name": "DeepSeek-V4.1-Flash-1214",
+   "short": "DeepSeek-V4.1 1214 STQ-2.5",
+   "variant": "STQ-2.5 · Basalt engine",
+   "vendor": "deepseek",
+   "params": "763B-A16B",
+   "quant": "STQ-2.5 PAIR1 (.basalt pack)",
+   "placement": "hybrid",
+   "where": "2 GPUs + RAM + NVMe",
+   "recommended": false,
+   "reference": false,
+   "partial": false,
+   "effort": "low",
+   "engineOf": null,
+   "maxEffort": false,
+   "speedOnly": false,
+   "status": "done",
+   "notes": "DeepSeek-V4.1-Flash-1214 unpruned (all 384 experts) in STQ-2.5 PAIR1 trellis (2.5 bpw routed experts, Q8_0 trunk, lossless MXFP8 Engram table read from NVMe) on Basalt main (sm_120 + AVX-512, DSpark drafting, peer mode: 157/384 experts on PRO 6000, 28 on 5090, 199 in RAM, 0 on SSD; dynamic vision; 14 GiB of the RTX 5090 kept free for Handy).",
+   "vramGiB": [
+    88.8,
+    17.0
+   ],
+   "ramGiB": 82.3,
+   "scores": {
+    "textCore": 94.7,
+    "textCoreCI": [
+     89.7,
+     99.2
+    ],
+    "allSuites": 95.2,
+    "suites": {
+     "tool_calling": 66.7,
+     "zh_intent": 90.6,
+     "finance_extract": 100.0,
+     "ts_coding": 100.0,
+     "reasoning": 100.0,
+     "vision": 100.0,
+     "browser_agent": 100.0,
+     "agent_e2e": 100.0,
+     "repo_qa": 100.0
+    },
+    "repo_replay": null,
+    "debug": null,
+    "long_horizon": null
+   },
+   "suiteTimeS": {
+    "tool_calling": 6.8,
+    "zh_intent": 15.7,
+    "finance_extract": 9.0,
+    "ts_coding": 66.8,
+    "reasoning": 15.9,
+    "vision": 5.6,
+    "browser_agent": 22.8,
+    "agent_e2e": 30.0,
+    "repo_qa": 13.1
+   },
+   "agentFixS": 18.6,
+   "fullSuites": {
+    "score": 95.2,
+    "tasks": 65,
+    "rows": 65,
+    "suites": {
+     "tool_calling": {
+      "score": 66.7,
+      "tasks": 6,
+      "rows": 6
+     },
+     "zh_intent": {
+      "score": 90.6,
+      "tasks": 6,
+      "rows": 6
+     },
+     "finance_extract": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "ts_coding": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "reasoning": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "vision": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "browser_agent": {
+      "score": 100.0,
+      "tasks": 5,
+      "rows": 5
+     },
+     "agent_e2e": {
+      "score": 100.0,
+      "tasks": 6,
+      "rows": 6
+     },
+     "repo_qa": {
+      "score": 100.0,
+      "tasks": 18,
+      "rows": 18
+     }
+    }
+   },
+   "agentic": null,
+   "speed": {
+    "decode": 62.1,
+    "decodeSource": "speed test, MTP on",
+    "inTaskDecode": 76.9,
+    "ttft": 2.67,
+    "firstOutput": 6.92,
+    "taskTime": 15.7,
+    "prefill": {
+     "8k": 1404.0,
+     "32k": 2753.0,
+     "64k": 3442.0,
+     "117k": 3732.0
+    },
+    "ttftAt": {
+     "8k": 5.9,
+     "32k": 12.1,
+     "64k": 19.1,
+     "117k": 32.3
+    },
+    "decodeAt": {
+     "8k": 67.0,
+     "32k": 68.0,
+     "64k": 77.0,
+     "117k": 82.0
+    },
+    "ctx": 1048576,
+    "mtp": {
+     "on": 62.1,
+     "off": null,
+     "acceptance": 71.0,
+     "draft": 6
+    },
+    "concurrency": null
+   },
+   "endurance": null,
+   "cloudTaskTime": null,
+   "rows": 65,
+   "coreTasks": 59,
+   "coreRows": 59
   },
   {
    "id": "deepseek41-basalt",
@@ -12920,7 +13227,7 @@
    "title": "Both GPUs + system RAM",
    "verdict": "avoid",
    "metric": "3–22 tok/s",
-   "body": "Bigger models whose experts spill into RAM run, but slowly on llama.cpp: MiniMax-M3.1-Flash 428B 22 tok/s, DeepSeek-V4.1-Flash 748B 17 tok/s, GLM-5.3 753B SLIM IQ2_M 12 tok/s and GLM-5.3 753B IQ1_S 3 tok/s, at best about 1/7 of the single-GPU Q4. MiniMax-M3.1-Flash scored 78.3 on its 24 core tasks. Exception: on Basalt (peer mode + DSpark), DeepSeek-V4.1-Flash 763B reached 59 tok/s (92.6 text core)."
+   "body": "Bigger models whose experts spill into RAM run, but slowly on llama.cpp: MiniMax-M3.1-Flash 428B 22 tok/s, DeepSeek-V4.1-Flash 748B 17 tok/s, GLM-5.3 753B SLIM IQ2_M 12 tok/s and GLM-5.3 753B IQ1_S 3 tok/s, at best about 1/7 of the single-GPU Q4. MiniMax-M3.1-Flash scored 78.3 on its 24 core tasks. Exception: on Basalt (peer mode + DSpark), DeepSeek-V4.1-Flash-1214 763B reached 62 tok/s (94.7 text core)."
   },
   {
    "title": "Tensor parallel (-sm tensor)",
@@ -13003,7 +13310,8 @@
    "cloud-gemini-4-hydrogen-xhigh",
    "cloud-gemini-4-neon-xhigh",
    "cloud-gpt-6-astra-max",
-   "cloud-gpt-62-sol-max"
+   "cloud-gpt-62-sol-max",
+   "cloud-gpt-63-astra-max"
   ],
   "pending": {
    "local": [],
@@ -15510,6 +15818,51 @@
     ]
    },
    {
+    "id": "deepseek41-1214-stq25-basalt-pelican",
+    "model": "deepseek41-1214-stq25-basalt",
+    "onBoard": true,
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "variant": "STQ-2.5 · Basalt engine",
+    "vendor": "deepseek",
+    "local": true,
+    "where": "2 GPUs + RAM + NVMe",
+    "effort": "low",
+    "complete": true,
+    "running": false,
+    "attempts": [
+     {
+      "n": 1,
+      "file": "data/pelican/deepseek41-1214-stq25-basalt-1.svg",
+      "ok": true,
+      "animated": true,
+      "problem": null,
+      "seconds": 271.1,
+      "tokens": 17688,
+      "tps": 65.5
+     },
+     {
+      "n": 2,
+      "file": "data/pelican/deepseek41-1214-stq25-basalt-2.svg",
+      "ok": true,
+      "animated": true,
+      "problem": null,
+      "seconds": 263.2,
+      "tokens": 17032,
+      "tps": 64.7
+     },
+     {
+      "n": 3,
+      "file": "data/pelican/deepseek41-1214-stq25-basalt-3.svg",
+      "ok": true,
+      "animated": true,
+      "problem": null,
+      "seconds": 285.3,
+      "tokens": 19050,
+      "tps": 66.8
+     }
+    ]
+   },
+   {
     "id": "qwen38-27b-basalt-pelican",
     "model": "qwen38-27b-basalt",
     "onBoard": true,
@@ -15970,6 +16323,51 @@
       "problem": null,
       "seconds": 312.5,
       "tokens": 13860,
+      "tps": null
+     }
+    ]
+   },
+   {
+    "id": "cloud-gpt-63-astra-max-pelican",
+    "model": "cloud-gpt-63-astra-max",
+    "onBoard": true,
+    "name": "GPT-6.3 Astra",
+    "variant": "cloud · effort max",
+    "vendor": "openai",
+    "local": false,
+    "where": "Cloud (GitHub Copilot)",
+    "effort": "max",
+    "complete": true,
+    "running": false,
+    "attempts": [
+     {
+      "n": 1,
+      "file": "data/pelican/cloud-gpt-63-astra-max-1.svg",
+      "ok": true,
+      "animated": true,
+      "problem": null,
+      "seconds": 688.4,
+      "tokens": 39045,
+      "tps": null
+     },
+     {
+      "n": 2,
+      "file": "data/pelican/cloud-gpt-63-astra-max-2.svg",
+      "ok": true,
+      "animated": true,
+      "problem": null,
+      "seconds": 710.2,
+      "tokens": 42820,
+      "tps": null
+     },
+     {
+      "n": 3,
+      "file": "data/pelican/cloud-gpt-63-astra-max-3.svg",
+      "ok": true,
+      "animated": true,
+      "problem": null,
+      "seconds": 785.0,
+      "tokens": 45929,
       "tps": null
      }
     ]
@@ -16684,6 +17082,54 @@
     }
    },
    {
+    "id": "cloud-gpt-63-astra-gap",
+    "model": "cloud-gpt-63-astra-max",
+    "onBoard": true,
+    "name": "GPT-6.3 Astra",
+    "variant": "cloud · effort max",
+    "vendor": "openai",
+    "local": false,
+    "where": "Cloud (GitHub Copilot)",
+    "running": false,
+    "results": {
+     "arc_agi2": {
+      "effort": "high",
+      "otherEffort": 0,
+      "errors": 0,
+      "truncated": 0,
+      "medianSeconds": 41.0,
+      "medianTokens": 3154.0,
+      "n": 40,
+      "solved": 38,
+      "score": 95.0,
+      "ci": [
+       83.5,
+       98.6
+      ],
+      "complete": true
+     },
+     "omniscience": {
+      "effort": "high",
+      "otherEffort": 0,
+      "errors": 0,
+      "truncated": 0,
+      "medianSeconds": 28.1,
+      "medianTokens": 1062.0,
+      "n": 100,
+      "correct": 53,
+      "incorrect": 16,
+      "idk": 31,
+      "score": 53.0,
+      "ci": [
+       43.3,
+       62.5
+      ],
+      "index": 37.0,
+      "complete": true
+     }
+    }
+   },
+   {
     "id": "deepseek41-basalt-gap",
     "model": "deepseek41-basalt",
     "onBoard": true,
@@ -16904,8 +17350,8 @@
  },
  "verdict": {
   "pick": "flashnext-q4-1gpu-medium",
-  "en": "Qwen3.8-Flash-Next Q4 on the RTX PRO 6000 is the daily driver: top-tier quality (96.1 text core; 8 local setups score inside the leader's 95% interval, with Flash-Next Q5, Qwen3.8-27B max, Flash-Next Q4 Basalt, Qwen3.8-27B Basalt, GLM-5.3-Flash Q2, Qwen3.8-27B and DeepSeek-V4.1 Basalt), fast (163 tok/s, 5.2 s per task; the only faster model in the top tier is Qwen3.8-27B Basalt), and it leaves the other GPU free for a second model. The same weights on the Basalt engine decode 1.7x faster at the same quality (text core 96.0, inside the pick's 95% interval; real-repo fixes, debugging and long sessions at least as good); this workstation has run it on Basalt since 26 Nov. Cloud references on the same tasks: Gemini 4 Neon (xhigh) and GPT-6 Astra (max) score 96.7 (inside the local pick's 95% interval); the local pick is ahead of Claude Opus 5.5 (max), GPT-6.2 Sol (max) and Gemini 4 Hydrogen (xhigh).",
-  "zh": "主力：Qwen3.8-Flash-Next Q4，单卡 RTX PRO 6000。质量第一梯队（文本核心 96.1；有 8 个本地配置落在第一名的 95% 置信区间内，另外几个是 Flash-Next Q5、Qwen3.8-27B max、Flash-Next Q4 Basalt、Qwen3.8-27B Basalt、GLM-5.3-Flash Q2、Qwen3.8-27B、DeepSeek-V4.1 Basalt），速度快（163 tok/s，单题 5.2 秒；第一梯队里比它快的其他模型只有 Qwen3.8-27B Basalt），另一张卡空出来跑第二个模型。同一套权重换 Basalt 引擎，解码快 1.7 倍，质量一样（文本核心 96.0，在主力的 95% 置信区间内；真实仓库修 bug、调试、长程都不比原来差），11 月 26 日起这台机器日常改用 Basalt。云端参照（同一套题）：Gemini 4 Neon (xhigh)、GPT-6 Astra (max) 96.7 分（在本地主力的 95% 置信区间内），本地主力高于 Claude Opus 5.5 (max)、GPT-6.2 Sol (max)、Gemini 4 Hydrogen (xhigh)。",
+  "en": "Qwen3.8-Flash-Next Q4 on the RTX PRO 6000 is the daily driver: top-tier quality (96.1 text core; 9 local setups score inside the leader's 95% interval, with Flash-Next Q5, Qwen3.8-27B max, Flash-Next Q4 Basalt, DeepSeek-V4.1 1214 STQ-2.5, Qwen3.8-27B Basalt, GLM-5.3-Flash Q2, Qwen3.8-27B and DeepSeek-V4.1 Basalt), fast (163 tok/s, 5.2 s per task; the only faster model in the top tier is Qwen3.8-27B Basalt), and it leaves the other GPU free for a second model. The same weights on the Basalt engine decode 1.7x faster at the same quality (text core 96.0, inside the pick's 95% interval; real-repo fixes, debugging and long sessions at least as good); this workstation has run it on Basalt since 26 Nov. Cloud references on the same tasks: Gemini 4 Neon (xhigh), GPT-6 Astra (max) and GPT-6.3 Astra (max) score 96.7 (inside the local pick's 95% interval); the local pick is ahead of Claude Opus 5.5 (max), GPT-6.2 Sol (max) and Gemini 4 Hydrogen (xhigh).",
+  "zh": "主力：Qwen3.8-Flash-Next Q4，单卡 RTX PRO 6000。质量第一梯队（文本核心 96.1；有 9 个本地配置落在第一名的 95% 置信区间内，另外几个是 Flash-Next Q5、Qwen3.8-27B max、Flash-Next Q4 Basalt、DeepSeek-V4.1 1214 STQ-2.5、Qwen3.8-27B Basalt、GLM-5.3-Flash Q2、Qwen3.8-27B、DeepSeek-V4.1 Basalt），速度快（163 tok/s，单题 5.2 秒；第一梯队里比它快的其他模型只有 Qwen3.8-27B Basalt），另一张卡空出来跑第二个模型。同一套权重换 Basalt 引擎，解码快 1.7 倍，质量一样（文本核心 96.0，在主力的 95% 置信区间内；真实仓库修 bug、调试、长程都不比原来差），11 月 26 日起这台机器日常改用 Basalt。云端参照（同一套题）：Gemini 4 Neon (xhigh)、GPT-6 Astra (max)、GPT-6.3 Astra (max) 96.7 分（在本地主力的 95% 置信区间内），本地主力高于 Claude Opus 5.5 (max)、GPT-6.2 Sol (max)、Gemini 4 Hydrogen (xhigh)。",
   "headline": {
    "en": "Qwen3.8-Flash-Next Q4 on the RTX PRO 6000 is the daily driver: top-tier quality (96.1 text core) and fast (163 tok/s). Since 26 Nov it runs on the Basalt engine: the same weights at 282 tok/s, 1.7× llama.cpp.",
    "zh": "主力：Qwen3.8-Flash-Next Q4，单卡 RTX PRO 6000，质量第一梯队（文本核心 96.1），速度快（163 tok/s）。11 月 26 日起改用 Basalt 引擎：同一套权重 282 tok/s，是 llama.cpp 的 1.7 倍。"
@@ -16968,8 +17414,8 @@
      "zh": "本地最强对云端最强"
     },
     "text": {
-     "en": "Qwen3.8-27B xhigh 96.3 vs GPT-6 Astra max 96.7 (tied with Gemini 4 Neon xhigh): within noise. Behind on tool calling (−17), debugging (−10) and Chinese intent (−6); ahead on browser agent (+20); on public hard benchmarks the cloud leads: ARC-AGI-2 100% vs 26% and AA-Omniscience 55% vs 34%.",
-     "zh": "Qwen3.8-27B xhigh 96.3 对 GPT-6 Astra max 96.7（和 Gemini 4 Neon xhigh 并列），差距在误差内。落后：工具调用（−17）、调试（−10）、中文意图（−6）；领先：浏览器（+20）。公开难题上云端领先：ARC-AGI-2 100% 对 26%，AA-Omniscience 55% 对 34%。"
+     "en": "Qwen3.8-27B xhigh 96.3 vs GPT-6.3 Astra max 96.7 (tied with Gemini 4 Neon xhigh and GPT-6 Astra max): within noise. Behind on debugging (−10); on public hard benchmarks the cloud leads: ARC-AGI-2 100% vs 26% and AA-Omniscience 55% vs 34%.",
+     "zh": "Qwen3.8-27B xhigh 96.3 对 GPT-6.3 Astra max 96.7（和 Gemini 4 Neon xhigh、GPT-6 Astra max 并列），差距在误差内。落后：调试（−10）。公开难题上云端领先：ARC-AGI-2 100% 对 26%，AA-Omniscience 55% 对 34%。"
     },
     "href": "#max-vs-max",
     "see": {
@@ -17026,8 +17472,8 @@
      "zh": "放进内存的超大模型：llama.cpp 太慢"
     },
     "text": {
-     "en": "MiniMax-M3.1-Flash 428B, DeepSeek-V4.1-Flash 748B, GLM-5.3 753B SLIM IQ2_M and GLM-5.3 753B IQ1_S decode 3–22 tok/s on both GPUs plus system RAM, at best about 1/7 of the Q4; the best score was MiniMax-M3.1-Flash's 78.3 on 24 tasks. Exception: on Basalt (peer mode + DSpark), DeepSeek-V4.1-Flash 763B reached 59 tok/s (92.6 text core).",
-     "zh": "MiniMax-M3.1-Flash 428B、DeepSeek-V4.1-Flash 748B、GLM-5.3 753B SLIM IQ2_M、GLM-5.3 753B IQ1_S 放在两张卡加内存上只有 3–22 tok/s，最快也只有 Q4 的 1/7 左右；分数最高的 MiniMax-M3.1-Flash 是 78.3（24 题）。例外：换 Basalt（peer 模式 + DSpark）后，DeepSeek-V4.1-Flash 763B 跑到了 59 tok/s（文本核心 92.6）。"
+     "en": "MiniMax-M3.1-Flash 428B, DeepSeek-V4.1-Flash 748B, GLM-5.3 753B SLIM IQ2_M and GLM-5.3 753B IQ1_S decode 3–22 tok/s on both GPUs plus system RAM, at best about 1/7 of the Q4; the best score was MiniMax-M3.1-Flash's 78.3 on 24 tasks. Exception: on Basalt (peer mode + DSpark), DeepSeek-V4.1-Flash-1214 763B reached 62 tok/s (94.7 text core).",
+     "zh": "MiniMax-M3.1-Flash 428B、DeepSeek-V4.1-Flash 748B、GLM-5.3 753B SLIM IQ2_M、GLM-5.3 753B IQ1_S 放在两张卡加内存上只有 3–22 tok/s，最快也只有 Q4 的 1/7 左右；分数最高的 MiniMax-M3.1-Flash 是 78.3（24 题）。例外：换 Basalt（peer 模式 + DSpark）后，DeepSeek-V4.1-Flash-1214 763B 跑到了 62 tok/s（文本核心 94.7）。"
     },
     "href": "#hardware"
    }
@@ -17064,7 +17510,7 @@
   },
   {
    "title": "Cloud references",
-   "body": "Claude Opus 5.5, GPT-6 Astra, GPT-6.2 Sol, Gemini 4 Neon and Gemini 4 Hydrogen answer the same tasks through the GitHub Copilot CLI at their highest reasoning effort (max; xhigh for Gemini, its top setting) with built-in tools off (published now: Gemini 4 Neon (xhigh), GPT-6 Astra (max), Claude Opus 5.5 (max), GPT-6.2 Sol (max), Gemini 4 Hydrogen (xhigh)). Each task's own tools are given to the model over MCP and run by the same harness and graders. They are references, not ranked with the local setups, and their speed is not comparable."
+   "body": "Claude Opus 5.5, GPT-6 Astra, GPT-6.2 Sol, Gemini 4 Neon and Gemini 4 Hydrogen answer the same tasks through the GitHub Copilot CLI at their highest reasoning effort (max; xhigh for Gemini, its top setting) with built-in tools off (published now: Gemini 4 Neon (xhigh), GPT-6 Astra (max), GPT-6.3 Astra (max), Claude Opus 5.5 (max), GPT-6.2 Sol (max), Gemini 4 Hydrogen (xhigh)). Each task's own tools are given to the model over MCP and run by the same harness and graders. They are references, not ranked with the local setups, and their speed is not comparable."
   },
   {
    "title": "Pelican on a bicycle",
